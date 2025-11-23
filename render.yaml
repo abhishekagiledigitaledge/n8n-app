@@ -1,0 +1,16 @@
+services:
+- type: web
+name: n8n-automation
+env: docker
+dockerfilePath: Dockerfile
+plan: starter
+region: oregon
+envVars:
+- key: N8N_HOST
+value: 0.0.0.0
+- key: N8N_PORT
+value: 10000
+- key: N8N_PROTOCOL
+value: https
+- key: GENERIC_TIMEZONE
+value: Asia/Kolkata
